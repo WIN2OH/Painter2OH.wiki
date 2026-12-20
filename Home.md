@@ -24,7 +24,7 @@
 
 ## 相关链接
 
-- 源码仓库（Gitee 主仓库）：<https://github.com/WIN2OH/Painter2OH>
+- 源码仓库（Gitee 主仓库）：<https://gitee.com/system_administrator/mspaint2ohos>
 - 镜像仓库（GitHub）：<https://github.com/WIN2OH/Painter2OH>
 - 完整更新记录：仓库根目录 `UPDATE.md`
 - 工程说明：仓库根目录 `README.md`
